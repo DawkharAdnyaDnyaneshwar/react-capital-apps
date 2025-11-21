@@ -1,0 +1,58 @@
+.main-container {
+  background-color: #93c5fd;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Roboto';
+}
+
+.content-container {
+  width: 530px;
+  padding: 40px;
+  background-color: #f8fafc;
+  border-radius: 50px;
+}
+
+.heading {
+  color: #323f4b;
+  font-size: 30px;
+  font-weight: 500;
+}
+
+.drop-down-with-message {
+  display: flex;
+  align-items: center;
+}
+
+.options {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.drop-down-container {
+  width: 130px;
+  height: 40px;
+  padding: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  border: 3px solid #cbd2d9;
+}
+
+.question {
+  color: #000000;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.country {
+  color: #1e293b;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+@media all and (min-width: 758px) {
+  .drop-down-container {
+    width: 200px;
+  }
+}
